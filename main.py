@@ -77,7 +77,7 @@ def major_login(access_token, open_id):
             game.timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
             game.game_name = "free fire"
             game.game_version = 1
-            game.version_code = "1.111.1"
+            game.version_code = "1.132.1"
             game.os_info = "Android OS 9 / API-28 (PI/rel.cjw.20220518.114133)"
             game.device_type = "Handheld"
             game.network_provider = "Verizon Wireless"
